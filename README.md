@@ -4,7 +4,7 @@ Utah cohort-component population ODE, residential + statewide M&I water use, and
 
 ## Run
 
-```julia
+```bash
 julia --project=. -e 'using Pkg; Pkg.instantiate()'
 julia --project=. -e 'include("main.jl")'
 julia --project=. scripts/make_report_figs.jl
