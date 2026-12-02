@@ -5,11 +5,9 @@ Utah cohort-component population ODE, residential + statewide M&I water use, and
 ## Run
 
 ```julia
-using Pkg
-Pkg.activate(".")
-Pkg.instantiate()
-include("main.jl")                 # population + residential + sensitivity CSVs
-run(`julia scripts/make_report_figs.jl`)  # regenerate Results/report/
+julia --project=. -e 'using Pkg; Pkg.instantiate()'
+julia --project=. -e 'include("main.jl")'
+julia --project=. scripts/make_report_figs.jl
 ```
 
 Horizon knobs: [`src/config.jl`](src/config.jl).
