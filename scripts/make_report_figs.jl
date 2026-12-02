@@ -106,9 +106,10 @@ plot_statewide_water_accounting(; year_start = 2016, year_end = 2024,
     figfile = joinpath(RESULTS_REPORT, "statewide_water_accounting_2016_2024.png"))
 
 # ---- Companion scripts (M&I backtest + W_net) ---------------------------------
+const JULIA = Base.julia_cmd()
 for script in ("run_mi_backtest.jl", "run_wnet_forecast.jl", "run_wnet_stress_test.jl")
     println("\n=== Running scripts/$script ===")
-    run(`julia $(joinpath(ROOT, "scripts", script))`)
+    run(`$JULIA --project=$ROOT $(joinpath(ROOT, "scripts", script))`)
 end
 
 
