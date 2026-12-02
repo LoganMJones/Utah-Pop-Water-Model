@@ -1,6 +1,6 @@
 # Thirsty Utah: Population and Water Use
 
-Utah cohort-component population ODE, residential + statewide M&I water use, and statewide \(W_{\mathrm{net}}\) accounting.
+Utah cohort-component population ODE, residential + statewide M&I water use, and statewide $W_{\mathrm{net}}$ accounting.
 
 ## Run
 
