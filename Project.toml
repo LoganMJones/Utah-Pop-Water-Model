@@ -1,0 +1,11 @@
+name = "ThirstyUtahWaterUsage"
+uuid = "a3c8e5f0-7b2d-4e1a-9c4d-8f6a1b2c3d4e"
+version = "0.1.0"
+
+[deps]
+CSV = "336ed68f-0bac-5ca0-87d4-7b16caf5d00b"
+CairoMakie = "13f3f980-e62b-5c97-84e8-e1e5c9a1d1e8"
+DataFrames = "a93c6f00-e57d-5684-b7b6-d8193f3e46c0"
+DifferentialEquations = "0c46a032-eb83-5123-abaf-570d42b7fbaa"
+LaTeXStrings = "b964fa9f-0449-5b57-a5c2-d3ea65f4040f"
+Statistics = "10745b16-79ce-11e8-11f9-7d13ad32a3b2"
